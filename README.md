@@ -1,5 +1,5 @@
 <!--
-  ONEIDY / ENGINEERING PROFILE / DESIGN V2
+  ONEIDY / ENGINEERING PROFILE / DESIGN V3
   This profile prioritizes accurate project evidence and recruiter usability.
   SVG animations support reduced motion. GitHub does not run arbitrary JS in READMEs.
   BEFORE MERGE: change /design/animated-profile-20261207/assets/ to /main/assets/
@@ -34,27 +34,27 @@ Kissimmee, Florida · Remote preferred · Orlando-area opportunities considered
 
 ## 01 / Engineering focus
 
-I build AI-enabled software, backend services, and full-stack applications. My focus is on **retrieval that can be evaluated**, **outputs that can be traced to evidence**, and **systems that can be tested and maintained**.
+I build AI-enabled software, backend services, and full-stack applications. I focus on **retrieval that can be evaluated**, **outputs that can be traced to evidence**, and **systems that can be tested and maintained**.
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 01. AI systems
+### AI systems
 
 RAG, LangGraph workflows, model integrations, semantic search, structured outputs, and citation-ID checks.
 
 </td>
 <td width="33%" valign="top">
 
-### 02. Backend + data
+### Backend + data
 
 Python, FastAPI, Flask, REST APIs, SQL, data pipelines, ingestion, validation, and authentication.
 
 </td>
 <td width="33%" valign="top">
 
-### 03. Quality + delivery
+### Quality + delivery
 
 Pytest, Playwright, Docker, GitHub Actions, type-checking, regression suites, and technical documentation.
 
@@ -111,9 +111,25 @@ These figures are attributable to the linked AEGIS repository. Synthetic evaluat
 
 </div>
 
-The visual terminal represents documented project work. It is **not a live CI feed**. Explore the repository to inspect the tests, evaluation scripts, backend implementation, and CI configuration.
+The terminal animation illustrates documented engineering practices, not a live CI session. [Review the test suites, benchmarks, and implementation](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System).
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-dark.svg">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-light.svg" width="100%" alt="Decorative animated AI signal transition">
+</picture>
+</div>
 
 ## 05 / Featured systems
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/projects-dark.svg">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/projects-light.svg" width="100%" alt="Four custom animated previews of AEGIS, Observatory, Sentiment Lab, and Semantic Discovery">
+</picture>
+</div>
+
+Each system below has a concrete technical objective, source evidence, and implementation details. These are selected projects, not invented employer deployments.
 
 <table>
 <tr>
@@ -195,6 +211,13 @@ flowchart LR
 
 **Transparency:** document the distinction between hosted lightweight demonstrations, optional model integrations, and separately evaluated capabilities.
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-dark.svg">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-light.svg" width="100%" alt="Animated signal transition between engineering architecture and technology stack">
+</picture>
+</div>
+
 ## 07 / Technology stack
 
 <div align="center">
@@ -219,15 +242,22 @@ flowchart LR
 
 ## 08 / How to evaluate my work
 
-If you're reviewing this profile for an engineering position, start with **[AEGIS](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System)**. Follow the documented execution paths, review the test structure, and inspect the synthetic evaluation methodology. Then explore **[Sentiment Lab](https://github.com/itsmyfacade/sentiment-app)** and **[Semantic Discovery](https://github.com/itsmyfacade/recommender-app)** for smaller end-to-end applications with model-backed APIs and web frontends.
+**Start here if you're hiring.** For a technical review, begin with **[AEGIS](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System)**. Follow the documented execution paths, review the test structure, and inspect the synthetic evaluation methodology. Then explore **[Sentiment Lab](https://github.com/itsmyfacade/sentiment-app)** and **[Semantic Discovery](https://github.com/itsmyfacade/recommender-app)** for smaller end-to-end applications with model-backed APIs and web frontends.
 
 I am comfortable discussing architecture tradeoffs, current limitations, debugging, testing decisions, and what I would improve next.
 
-## 09 / Work together
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-dark.svg">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-light.svg" width="100%" alt="Animated neural signal transition">
+</picture>
+</div>
+
+## 09 / Contact and opportunities
 
 <div align="center">
 
-**Seeking Applied AI, Python backend, AI integration, software engineering, and QA automation opportunities.**
+**Open to remote engineering opportunities across Applied AI, Python backend, AI integrations, and automation.**
 
 <br>
 
