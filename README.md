@@ -1,268 +1,213 @@
 <!--
-  ONEIDY / ENGINEERING PROFILE / DESIGN V3
-  This profile prioritizes accurate project evidence and recruiter usability.
-  SVG animations support reduced motion. GitHub does not run arbitrary JS in READMEs.
-  BEFORE MERGE: change /design/animated-profile-20261207/assets/ to /main/assets/
+  ONEIDY / Engineering Profile / Signature edition
+  All metrics below are from documented synthetic or project-level evaluations.
+  The linked repo branch is a visual review branch. Before release, change asset URLs to /main/assets/.
+  The images use SVG/CSS motion with reduced-motion support. No arbitrary JavaScript.
 -->
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/hero-light.svg" width="100%" alt="Animated AI evidence network for Oneidy Constanza Garcia, applied AI and Python engineer.">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/hero-light.svg" width="100%" alt="Oneidy Constanza Garcia. Animated AI evidence network, Applied AI and Python Engineer, open to remote opportunities.">
 </picture>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1350&color=11A98B&center=true&vCenter=true&width=850&lines=Applied+AI+systems+with+verifiable+evidence;Python+backends+and+API+integrations;RAG+pipelines+%2B+agentic+workflows;Evaluation+%2B+regression+testing;Open+to+remote+engineering+opportunities" alt="Animated rotating engineering specialties">
-
-<br>
-
-<a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20Opportunity"><img alt="Contact for hiring" src="https://img.shields.io/badge/HIRE%20%2F%20CONTACT-087F7A?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://itsmyfacade.github.io/"><img alt="Visit portfolio" src="https://img.shields.io/badge/ENGINEERING%20PORTFOLIO-142C42?style=for-the-badge&logo=githubpages&logoColor=white"></a>
-<a href="https://itsmyfacade.github.io/resume/Oneidy_Constanza_Garcia_AI_Engineer.pdf"><img alt="View resume" src="https://img.shields.io/badge/RESUME-3069B8?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
-<a href="https://linkedin.com/in/oneidy"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20Opportunity"><img src="https://img.shields.io/badge/CONTACT%20ME-087F78?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Oneidy"></a>&nbsp;
+<a href="https://itsmyfacade.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-17344A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Engineering portfolio"></a>&nbsp;
+<a href="https://itsmyfacade.github.io/resume/Oneidy_Constanza_Garcia_AI_Engineer.pdf"><img src="https://img.shields.io/badge/RESUME-386FC3?style=for-the-badge&logo=readthedocs&logoColor=white" alt="AI Engineer resume"></a>&nbsp;
+<a href="https://linkedin.com/in/oneidy"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
 
 <br><br>
 
-<b>Applied AI Engineer | Python Backend Engineer | Full Stack Development</b><br>
-Kissimmee, Florida · Remote preferred · Orlando-area opportunities considered
+**Applied AI Engineer · Python Software Engineer · Backend and Full Stack Systems**
+
+Kissimmee, Florida · Remote preferred · Available for interviews
 
 </div>
 
----
+## The engineer behind the systems
 
-## 01 / Engineering focus
-
-I build AI-enabled software, backend services, and full-stack applications. I focus on **retrieval that can be evaluated**, **outputs that can be traced to evidence**, and **systems that can be tested and maintained**.
+I build intelligent software and the supporting infrastructure: Python APIs, retrieval workflows, SQL-backed data services, automated tests, and full-stack interfaces. I care about explaining the *why*, reproducing the *how*, and demonstrating the *result*.
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-### AI systems
-
-RAG, LangGraph workflows, model integrations, semantic search, structured outputs, and citation-ID checks.
-
-</td>
-<td width="33%" valign="top">
-
-### Backend + data
-
-Python, FastAPI, Flask, REST APIs, SQL, data pipelines, ingestion, validation, and authentication.
-
-</td>
-<td width="33%" valign="top">
-
-### Quality + delivery
-
-Pytest, Playwright, Docker, GitHub Actions, type-checking, regression suites, and technical documentation.
-
-</td>
+<td valign="top" width="33%"><b>01 / Build</b><p>FastAPI, Flask, Python, REST APIs, React, Next.js, SQL, TypeScript, integrations.</p></td>
+<td valign="top" width="33%"><b>02 / Reason</b><p>RAG, LangGraph, structured findings, semantic and keyword retrieval, evidence identifiers.</p></td>
+<td valign="top" width="33%"><b>03 / Verify</b><p>Retrieval benchmarks, Pytest, Playwright, Docker, CI, data validation and documentation.</p></td>
 </tr>
 </table>
 
-## 02 / Intelligence in motion
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/ai-network-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/ai-network-light.svg" width="100%" alt="Animated AEGIS data flow from ingest to retrieve, analyze, synthesize, and validate.">
-</picture>
-
-</div>
-
-AEGIS uses a **bounded, typed investigation workflow** across document retrieval, read-only SQL, structured synthesis, and canonical evidence citation checks. The animation is a conceptual map of this flow, not an assertion that a generative model is running in the hosted lightweight demonstration.
-
-**[Explore AEGIS source](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System)** · **[Read the engineering case study](https://itsmyfacade.github.io/)** · **[Try the hosted demonstration](https://aegis-ai-y41k.onrender.com/demo/)**
-
-## 03 / Measurable engineering
+## Featured system: AEGIS
 
 <div align="center">
 
 <a href="https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/proof-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/proof-light.svg" width="100%" alt="AEGIS: 1,200 synthetic retrieval benchmark cases; Recall at five 83.75 percent; 113 Python and 15 browser tests.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/aegis-showcase-dark.svg">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/aegis-showcase-light.svg" width="100%" alt="Animated visual of AEGIS, evidence-grounded AI investigation with retrieval, structured analysis, citations and synthetic benchmark.">
 </picture>
 </a>
 
 </div>
 
-| What was measured | Reported project result | Interpretation |
-|:--|:--|:--|
-| Retrieval benchmark | **1,200 cases / 90 evidence documents** | Synthetic evaluation data |
-| Recall@5 | **63.15% to 83.75%** | Retrieval optimization result |
-| Mean Reciprocal Rank | **0.5104 to 0.8559** | Ranking improvement in that benchmark |
-| Investigation scenarios | **20** | Separate interactive demonstration cases |
-| Automated tests | **113 Python + 15 Playwright** | Project-reported test coverage counts |
+**The problem:** AI conclusions can sound convincing without sufficient evidence.
 
-These figures are attributable to the linked AEGIS repository. Synthetic evaluation is not proof of enterprise production accuracy. Citation-ID verification checks referenced identifiers; it does not by itself prove semantic entailment.
+**My approach:** A bounded FastAPI and LangGraph investigation workflow that combines document retrieval, read-only SQL, structured synthesis, and canonical citation-ID checks.
 
-## 04 / Inside the engineering lab
+**What is measurable:** A separate synthetic retrieval benchmark covering 1,200 cases and 90 evidence documents. Optimized Recall@5 improved from 63.15% to 83.75%; MRR from 0.5104 to 0.8559. The demonstration also includes 20 interactive scenarios.
+
+**Where the boundary is:** Retrieval metrics do not establish production answer accuracy. Citation-ID validation does not establish semantic entailment. The hosted lightweight mode is not presented as an active enterprise LLM deployment.
+
+[Explore code](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System) · [Hosted demonstration](https://aegis-ai-y41k.onrender.com/demo/) · [Engineering portfolio](https://itsmyfacade.github.io/)
+
+## Measured, not imagined
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/proof-dark.svg">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/proof-light.svg" width="100%" alt="AEGIS project evidence: 1200 synthetic retrieval cases, optimized Recall at five of 83.75 percent, and 113 Python plus 15 Playwright tests.">
+</picture>
+
+</div>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/terminal-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/terminal-light.svg" width="100%" alt="Animated engineering terminal showing project-reported test results, synthetic retrieval metrics, and citation-ID checking.">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/terminal-light.svg" width="100%" alt="Animated illustrated engineering terminal showing project-reported tests, synthetic retrieval evaluation and citation-ID verification.">
 </picture>
 
 </div>
 
-The terminal animation illustrates documented engineering practices, not a live CI session. [Review the test suites, benchmarks, and implementation](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System).
+<sub>The terminal is an illustration of documented engineering work, not a live test runner or CI feed. All metrics relate to the linked AEGIS project.</sub>
+
+## More systems I built
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-light.svg" width="100%" alt="Decorative animated AI signal transition">
-</picture>
-</div>
 
-## 05 / Featured systems
-
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/projects-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/projects-light.svg" width="100%" alt="Four custom animated previews of AEGIS, Observatory, Sentiment Lab, and Semantic Discovery">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/projects-light.svg" width="100%" alt="Animated technical preview gallery for AEGIS, Intelligence Observatory, Sentiment Lab and Semantic Discovery.">
 </picture>
-</div>
 
-Each system below has a concrete technical objective, source evidence, and implementation details. These are selected projects, not invented employer deployments.
+</div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### [AEGIS](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System)
-**Evidence-grounded investigation workflows**
-
-Python, FastAPI, LangGraph, SQL, retrieval evaluation, structured synthesis, citation validation.
-
-**Proof:** 20 investigation scenarios, a separate 1,200-case synthetic retrieval benchmark, test suites, and implementation documentation.
-
-[Source + architecture](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System) · [Demo](https://aegis-ai-y41k.onrender.com/demo/)
-
-</td>
-<td width="50%" valign="top">
+<td valign="top" width="50%">
 
 ### [AEGIS Intelligence Observatory](https://itsmyfacade.github.io/observatory/)
 **Operational data intelligence**
 
-Python ETL, SQLite, deterministic validation, reporting datasets, CSV exports, Power BI handoff, and a browser dashboard companion.
+Deterministic Python ETL, SQLite validation, synthetic operational records, CSV exports, a Power BI handoff, and a browser dashboard companion.
 
-**Proof:** reproducible transformations and synthetic operational analytics.
+[Explore case study](https://itsmyfacade.github.io/observatory/)
 
-[Project walkthrough](https://itsmyfacade.github.io/observatory/)
+</td>
+<td valign="top" width="50%">
+
+### [Sentiment Lab](https://github.com/itsmyfacade/sentiment-app)
+**Transformer-backed NLP**
+
+DistilBERT inference served through Flask and Next.js. Includes single and batch analysis, confidence scores, history, and CSV export.
+
+[Code](https://github.com/itsmyfacade/sentiment-app) · [Demo](https://sentiment-lab-web.onrender.com)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### [Sentiment Lab](https://github.com/itsmyfacade/sentiment-app)
-**Transformer-backed NLP application**
-
-DistilBERT inference served through Flask with a Next.js frontend. Single and batch sentiment analysis, confidence scores, history, and CSV exports.
-
-**Stack:** Python, PyTorch, Transformers, Flask, Next.js, Docker, GitHub Actions.
-
-[Source](https://github.com/itsmyfacade/sentiment-app) · [Demo](https://sentiment-lab-web.onrender.com)
-
-</td>
-<td width="50%" valign="top">
+<td valign="top" width="50%">
 
 ### [Semantic Discovery](https://github.com/itsmyfacade/recommender-app)
-**Embedding-based semantic ranking**
+**Semantic ranking beyond keywords**
 
-MiniLM embeddings, cosine similarity, and a Flask/Next.js interface over an 80-item synthetic demonstration catalog.
+MiniLM embeddings, normalized vectors, cosine similarity and a search interface over 80 synthetic demonstration items.
 
-**Proof:** five-query sample evaluation; Recall@5 of 0.6833 and MRR of 1.0000. Not a production ranking benchmark.
+A five-query sample produced Recall@5 of 0.6833 and MRR of 1.0000. This is not a production ranking benchmark.
 
-[Source](https://github.com/itsmyfacade/recommender-app) · [Demo](https://semantic-discovery-web.onrender.com)
+[Code](https://github.com/itsmyfacade/recommender-app) · [Demo](https://semantic-discovery-web.onrender.com)
+
+</td>
+<td valign="top" width="50%">
+
+### [AEGIS Investigation System](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System)
+**Evidence-first investigation workflow**
+
+Typed execution state, read-only SQL tools, canonical evidence references, configurable model integrations, and regression tests.
+
+[Architecture and tests](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System)
 
 </td>
 </tr>
 </table>
 
-> **Demo availability:** Free-tier hosting can sleep or become temporarily unavailable. Source repositories and written project evidence remain the primary proof of engineering work.
+<sub>Hosted demos on free-tier infrastructure may sleep or be temporarily unavailable. The repositories and case studies are the durable engineering references.</sub>
 
-## 06 / Architecture and engineering decisions
+## How the intelligence moves
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/ai-network-dark.svg">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/ai-network-light.svg" width="100%" alt="Animated conceptual path from ingestion through retrieval, analysis, synthesis and citation validation.">
+</picture>
+
+</div>
 
 ```mermaid
 flowchart LR
-    A[User request] --> B[FastAPI boundary]
-    B --> C[Typed workflow]
-    C --> D[Document retrieval]
-    C --> E[Read-only SQL]
-    D --> F[Structured findings]
-    E --> F
-    F --> G[Citation registry validation]
-    G --> H[Evidence-linked response]
-    G --> I[Flag unsupported IDs]
+    A[Investigation request] --> B[Typed FastAPI workflow]
+    B --> C[Document retrieval]
+    B --> D[Read-only SQL]
+    C --> E[Structured findings]
+    D --> E
+    E --> F[Citation registry checks]
+    F --> G[Evidence-linked response]
+    F --> H[Flag unsupported references]
 ```
 
-**Retrieval:** benchmark alternatives with synthetic held-out queries instead of claiming model quality from a handful of anecdotes.
+This architecture diagram describes the evidence-handling path, not a claim that the system has been validated for every enterprise use case.
 
-**Evidence:** maintain canonical source identifiers and reject unsupported references where validation detects them.
-
-**Reliability:** automated tests, bounded workflows, typed inputs, explicit error handling, and CI checks.
-
-**Transparency:** document the distinction between hosted lightweight demonstrations, optional model integrations, and separately evaluated capabilities.
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-light.svg" width="100%" alt="Animated signal transition between engineering architecture and technology stack">
-</picture>
-</div>
-
-## 07 / Technology stack
+## Engineering toolkit
 
 <div align="center">
 
-### Languages and interfaces
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,html,css&perline=7" alt="Python, TypeScript, JavaScript, React, Next.js, HTML, CSS" width="375">
-
-### APIs, data and delivery
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,sqlite,docker,git,githubactions,aws&perline=8" alt="FastAPI, Flask, PostgreSQL, SQLite, Docker, Git, GitHub Actions and AWS" width="425">
-
-</div>
-
-| Discipline | Practical tools and concepts |
-|:--|:--|
-| **AI application engineering** | RAG, LangGraph, LangChain, BM25, embeddings, Sentence Transformers, evaluation, AWS Bedrock integration, evidence grounding |
-| **Software and API development** | Python, FastAPI, Flask, Pydantic, REST, JSON, TypeScript, JavaScript, React, Next.js |
-| **Databases and analytics** | PostgreSQL, SQLite, SQL, Supabase, ETL, data quality, Power BI |
-| **Testing and operations** | Pytest, Playwright, Ruff, Pyright, Docker, GitHub Actions, CI/CD, API troubleshooting |
-| **Additional experience** | C#, Java, PowerShell, Bash, documentation and technical operations |
-
-## 08 / How to evaluate my work
-
-**Start here if you're hiring.** For a technical review, begin with **[AEGIS](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System)**. Follow the documented execution paths, review the test structure, and inspect the synthetic evaluation methodology. Then explore **[Sentiment Lab](https://github.com/itsmyfacade/sentiment-app)** and **[Semantic Discovery](https://github.com/itsmyfacade/recommender-app)** for smaller end-to-end applications with model-backed APIs and web frontends.
-
-I am comfortable discussing architecture tradeoffs, current limitations, debugging, testing decisions, and what I would improve next.
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-light.svg" width="100%" alt="Animated neural signal transition">
-</picture>
-</div>
-
-## 09 / Contact and opportunities
-
-<div align="center">
-
-**Open to remote engineering opportunities across Applied AI, Python backend, AI integrations, and automation.**
+<img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,fastapi,flask&perline=7" width="420" alt="Python, TypeScript, JavaScript, React, Next.js, FastAPI, Flask">
 
 <br>
 
-<a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Software%20Engineering%20Opportunity"><img src="https://img.shields.io/badge/LET'S%20TALK-087F7A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Oneidy about an engineering opportunity"></a>
-<a href="https://itsmyfacade.github.io/"><img src="https://img.shields.io/badge/VIEW%20WORK-172B4D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open engineering portfolio"></a>
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,git,githubactions,aws&perline=6" width="355" alt="PostgreSQL, SQLite, Docker, Git, GitHub Actions, AWS">
+
+</div>
+
+| Focus | Technologies and methods |
+|:--|:--|
+| AI | RAG, LangGraph, LangChain, embeddings, Sentence Transformers, BM25, semantic search, evaluation, AWS Bedrock integration |
+| Backend | Python, FastAPI, Flask, Pydantic, REST, SQL, PostgreSQL, SQLite, Supabase |
+| Full stack | TypeScript, JavaScript, React, Next.js, responsive interfaces |
+| Quality | Pytest, Playwright, Ruff, Pyright, GitHub Actions, Docker, regression testing |
+| Additional | C#, Java, PowerShell, Bash, ETL, Power BI, technical documentation |
+
+## Work with me
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-dark.svg">
+  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-light.svg" width="100%" alt="Animated neural signal accent.">
+</picture>
+
+<br>
+
+**Open to remote opportunities in Applied AI, Python Backend, AI Integrations, Software Engineering and QA Automation.**
+
+<br><br>
+
+<a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20Opportunity"><img src="https://img.shields.io/badge/LET'S%20TALK-087F78?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Oneidy about work"></a>&nbsp;
+<a href="https://itsmyfacade.github.io/"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-17344A?style=for-the-badge&logo=githubpages&logoColor=white" alt="See engineering portfolio"></a>
 
 <br><br>
 
