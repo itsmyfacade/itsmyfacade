@@ -1,16 +1,13 @@
 <!--
-  ONEIDY / Engineering Profile / Signature edition
+  ONEIDY / Engineering Profile / Midnight Edition
   All metrics below are from documented synthetic or project-level evaluations.
   The linked repo branch is a visual review branch. Before release, change asset URLs to /main/assets/.
-  The images use SVG/CSS motion with reduced-motion support. No arbitrary JavaScript.
+  The images use SVG/CSS motion with reduced-motion support. All custom art intentionally stays dark across viewer themes.
 -->
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/hero-light.svg" width="100%" alt="Oneidy Constanza Garcia. Animated AI evidence network, Applied AI and Python Engineer, open to remote opportunities.">
-</picture>
+<img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/hero-dark.svg" width="100%" alt="Oneidy Constanza Garcia. Animated AI evidence network, Applied AI and Python Engineer, open to remote opportunities.">
 
 <br>
 
@@ -44,10 +41,7 @@ I build intelligent software and the supporting infrastructure: Python APIs, ret
 <div align="center">
 
 <a href="https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/aegis-showcase-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/aegis-showcase-light.svg" width="100%" alt="Animated visual of AEGIS, evidence-grounded AI investigation with retrieval, structured analysis, citations and synthetic benchmark.">
-</picture>
+<img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/aegis-showcase-dark.svg" width="100%" alt="Animated visual of AEGIS, evidence-grounded AI investigation with retrieval, structured analysis, citations and synthetic benchmark.">
 </a>
 
 </div>
@@ -66,19 +60,13 @@ I build intelligent software and the supporting infrastructure: Python APIs, ret
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/proof-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/proof-light.svg" width="100%" alt="AEGIS project evidence: 1200 synthetic retrieval cases, optimized Recall at five of 83.75 percent, and 113 Python plus 15 Playwright tests.">
-</picture>
+<img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/proof-dark.svg" width="100%" alt="AEGIS project evidence: 1200 synthetic retrieval cases, optimized Recall at five of 83.75 percent, and 113 Python plus 15 Playwright tests.">
 
 </div>
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/terminal-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/terminal-light.svg" width="100%" alt="Animated illustrated engineering terminal showing project-reported tests, synthetic retrieval evaluation and citation-ID verification.">
-</picture>
+<img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/terminal-dark.svg" width="100%" alt="Animated illustrated engineering terminal showing project-reported tests, synthetic retrieval evaluation and citation-ID verification.">
 
 </div>
 
@@ -88,10 +76,7 @@ I build intelligent software and the supporting infrastructure: Python APIs, ret
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/projects-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/projects-light.svg" width="100%" alt="Animated technical preview gallery for AEGIS, Intelligence Observatory, Sentiment Lab and Semantic Discovery.">
-</picture>
+<img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/projects-dark.svg" width="100%" alt="Animated technical preview gallery for AEGIS, Intelligence Observatory, Sentiment Lab and Semantic Discovery.">
 
 </div>
 
@@ -150,10 +135,7 @@ Typed execution state, read-only SQL tools, canonical evidence references, confi
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/ai-network-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/ai-network-light.svg" width="100%" alt="Animated conceptual path from ingestion through retrieval, analysis, synthesis and citation validation.">
-</picture>
+<img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/ai-network-dark.svg" width="100%" alt="Animated conceptual path from ingestion through retrieval, analysis, synthesis and citation validation.">
 
 </div>
 
@@ -195,10 +177,7 @@ This architecture diagram describes the evidence-handling path, not a claim that
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-dark.svg">
-  <img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-light.svg" width="100%" alt="Animated neural signal accent.">
-</picture>
+<img src="https://raw.githubusercontent.com/itsmyfacade/itsmyfacade/design/animated-profile-20261207/assets/signal-dark.svg" width="100%" alt="Animated neural signal accent.">
 
 <br>
 
