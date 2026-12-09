@@ -8,7 +8,7 @@
 -->
 
 <div align="center">
-  <img src="assets/oneidy-signature-hero.svg" width="100%" alt="Oneidy Constanza Garcia. Animated emerald waveform and precision rotating circular unlock geometry. Applied AI, Python backend, evidence-driven engineering.">
+  <a href="https://itsmyfacade.github.io/" title="Explore Oneidy’s engineering portfolio"><img src="assets/oneidy-signature-hero.svg" width="100%" alt="Oneidy Constanza Garcia. Animated soft emerald light sweep, rotating unlock rings, and engineering signal paths. Explore the engineering portfolio."></a>
 </div>
 
 
