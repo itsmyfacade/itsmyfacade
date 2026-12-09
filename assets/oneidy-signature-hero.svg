@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Oneidy Constanza Garcia. Animated vector hero with a subtle sliding glare, rotating unlock rings and precision engineering signal paths.">
 <style>
 .dot{animation:p 1.6s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
-.scan{animation:s 8.8s linear infinite} @keyframes s{0%{transform:translateX(-290px)}100%{transform:translateX(1200px)}}
+.scan{animation:s 11.8s linear infinite} @keyframes s{0%{transform:translateX(-290px)}100%{transform:translateX(1200px)}}
 .fade{animation:f 1.2s ease-out both} @keyframes f{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.dot,.scan,.fade{animation:none}}
 
@@ -19,9 +19,9 @@
 .trace{animation:flow 10s linear infinite;stroke-dasharray:7 17}.trace.alt{animation-duration:13s;animation-direction:reverse}.trace-node{animation:nodePulse 3.8s ease-in-out infinite}@keyframes flow{to{stroke-dashoffset:-240}}@keyframes nodePulse{0%,100%{opacity:.35}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.trace,.trace-node{animation:none!important}}
 </style>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14201e"/><stop offset=".52" stop-color="#153528"/><stop offset="1" stop-color="#175238"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1A2825"/><stop offset=".52" stop-color="#1C4032"/><stop offset="1" stop-color="#245943"/></linearGradient>
 <linearGradient id="traceGradient" x1="0" y1="0" x2="1"><stop stop-color="#2f9872" stop-opacity=".04"/><stop offset=".45" stop-color="#5cbe9c" stop-opacity=".7"/><stop offset=".85" stop-color="#82bfbe" stop-opacity=".38"/><stop offset="1" stop-color="#76c3a2" stop-opacity=".07"/></linearGradient>
-<linearGradient id="beam" x1="0" x2="1"><stop stop-color="#6af1b6" stop-opacity="0"/><stop offset=".32" stop-color="#bfffe0" stop-opacity=".045"/><stop offset=".53" stop-color="#d5ffe7" stop-opacity=".20"/><stop offset=".7" stop-color="#86f1c0" stop-opacity=".055"/><stop offset="1" stop-color="#6af1b6" stop-opacity="0"/></linearGradient>
+<linearGradient id="beam" x1="0" x2="1"><stop stop-color="#6af1b6" stop-opacity="0"/><stop offset=".32" stop-color="#bfffe0" stop-opacity=".045"/><stop offset=".53" stop-color="#d5ffe7" stop-opacity=".115"/><stop offset=".7" stop-color="#86f1c0" stop-opacity=".035"/><stop offset="1" stop-color="#6af1b6" stop-opacity="0"/></linearGradient>
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7bd5a2" stroke-opacity=".035"/></pattern>
 <clipPath id="c"><rect width="1200" height="320" rx="18"/></clipPath>
 <linearGradient id="facetFill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#317a65" stop-opacity=".60"/><stop offset=".55" stop-color="#194b43" stop-opacity=".56"/><stop offset="1" stop-color="#112f37" stop-opacity=".68"/></linearGradient><linearGradient id="facetEdge" x1="0" x2="1"><stop stop-color="#78dcb7"/><stop offset=".55" stop-color="#90d6cd"/><stop offset="1" stop-color="#9dbcee"/></linearGradient><radialGradient id="orbitHalo"><stop offset="0" stop-color="#1ebf82" stop-opacity=".13"/><stop offset=".68" stop-color="#31b68d" stop-opacity=".05"/><stop offset="1" stop-color="#0b1f14" stop-opacity="0"/></radialGradient></defs>
@@ -67,8 +67,14 @@
 <path d="M1027.89 110.11L1082.34 55.66" stroke="#9adac2" stroke-opacity=".18" stroke-width="0.75"/>
 <path d="M1036.63 121.50L1103.32 83.00" stroke="#5bad97" stroke-opacity=".075" stroke-width="0.75"/>
 <path d="M1042.13 134.76L1116.50 114.84" stroke="#5bad97" stroke-opacity=".075" stroke-width="0.75"/></g>
+<g aria-hidden="true">
+<ellipse cx="989" cy="149" rx="157" ry="52" transform="rotate(-29 989 149)" fill="none" stroke="#82C8B3" stroke-opacity=".24" stroke-width="1.2"/>
+<ellipse cx="989" cy="149" rx="160" ry="47" transform="rotate(32 989 149)" fill="none" stroke="#9ACDD1" stroke-opacity=".22" stroke-width=".9"/>
+<ellipse cx="989" cy="149" rx="145" ry="40" transform="rotate(82 989 149)" fill="none" stroke="#7ABFA5" stroke-opacity=".14" stroke-width=".9"/>
+<path d="M885 112Q989 60 1096 113M881 191Q989 243 1094 188" stroke="#98D5B6" stroke-opacity=".16" stroke-width="1.1" fill="none"/>
+</g>
 <g class="ring-a">
-<circle cx="989" cy="149" r="126" fill="none" stroke="url(#facetEdge)" stroke-width="2.4" stroke-opacity=".68" stroke-dasharray="81 18 42 33" />
+<circle cx="989" cy="149" r="126" fill="none" stroke="url(#facetEdge)" stroke-width="2.4" stroke-opacity=".61" stroke-dasharray="81 18 42 33" />
 <circle cx="989" cy="149" r="117" fill="none" stroke="#7cbfa9" stroke-width=".7" stroke-opacity=".3" stroke-dasharray="2 12"/>
 <circle cx="1104.00" cy="149.00" r="3.4" fill="#bbefdd" opacity=".68"/>
 <circle cx="1103.32" cy="215.00" r="2.2" fill="#6cbb9c" opacity=".42"/>
@@ -83,7 +89,7 @@
 <circle cx="1046.50" cy="49.41" r="2.2" fill="#6cbb9c" opacity=".42"/>
 <circle cx="1103.32" cy="83.00" r="2.2" fill="#6cbb9c" opacity=".42"/>
 </g>
-<g class="ring-b"><circle cx="989" cy="149" r="99" fill="none" stroke="#8fc5bb" stroke-width="2.6" stroke-opacity=".55" stroke-dasharray="52 19 88 35"/><circle cx="989" cy="149" r="90" fill="none" stroke="#abcdb6" stroke-opacity=".25" stroke-width=".8" stroke-dasharray="4 13"/></g>
+<g class="ring-b"><circle cx="989" cy="149" r="99" fill="none" stroke="#8fc5bb" stroke-width="2.6" stroke-opacity=".47" stroke-dasharray="52 19 88 35"/><circle cx="989" cy="149" r="90" fill="none" stroke="#abcdb6" stroke-opacity=".25" stroke-width=".8" stroke-dasharray="4 13"/></g>
 <g class="ring-c"><circle cx="989" cy="149" r="74" fill="none" stroke="#a2ddba" stroke-width="2" stroke-opacity=".66" stroke-dasharray="18 17 40 11"/><circle cx="989" cy="149" r="63" fill="none" stroke="#afd9bf" stroke-opacity=".18" stroke-width="1.5"/></g>
 <g class="spark">
 <polygon points="989,92 1035,116 1042,161 1002,204 956,196 930,155 948,113" fill="url(#facetFill)" stroke="url(#facetEdge)" stroke-width="1.6" stroke-opacity=".85"/>
