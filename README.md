@@ -45,14 +45,27 @@
 </tr>
 </table>
 
+<h3 align="center">Engineering evidence / verified project records</h3>
+
 <div align="center">
-  <a href="https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System">
+  <a href="https://github.com/itsmyfacade/PROVENYXIS">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/proof-v10-dark.svg">
-      <img src="assets/proof-v10-light.svg" width="100%" alt="Verified project evidence: 1500 synthetic PROVENYXIS documents, 1200 synthetic AEGIS retrieval cases, optimized AEGIS Recall at five of 83.75 percent.">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/proof-provenyxis-dark-v14.svg">
+      <img src="assets/proof-provenyxis-light-v14.svg" width="100%" alt="PROVENYXIS: 1500 synthetic documents, six extraction format paths, 21 passing local tests with one model-dependent cross-encoder skip, six accepted workbench views, and a separately designed 2500-case evaluation not yet complete.">
     </picture>
   </a>
 </div>
+
+<div align="center">
+  <a href="https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System/blob/main/docs/PHASE3_RELEASE_EVIDENCE.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/proof-aegis-dark-v14.svg">
+      <img src="assets/proof-aegis-light-v14.svg" width="100%" alt="AEGIS evaluation: 1200 synthetic retrieval cases, 90 documents, 20 investigation scenarios and 40 pending independent review cases. Baseline versus optimized Recall at 5, MRR, nDCG at 5, evidence coverage, abstention and latency.">
+    </picture>
+  </a>
+</div>
+
+<p align="center"><sub>Full methods, exact benchmark definitions and limitations: <a href="https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System/blob/main/docs/PHASE3_RELEASE_EVIDENCE.md">AEGIS release evidence</a> · <a href="https://github.com/itsmyfacade/PROVENYXIS/blob/main/docs/EVALUATION_METHODOLOGY.md">PROVENYXIS methodology</a></sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-v10-dark.svg">
