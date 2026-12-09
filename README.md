@@ -13,20 +13,18 @@
 
 
 
-<p align="center">
-  <strong>Applied AI · Python Backend · Evidence-Based Systems</strong><br>
-  Kissimmee, Florida · Remote preferred · Orlando-area opportunities considered
-</p>
+<div align="center">
+<img src="assets/engineering-identity-v12.svg" width="100%" alt="Applied AI, Python Backend and Software Engineering. Kissimmee Florida, remote preferred.">
+</div>
 
-<p align="center">
-  <a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20opportunity"><strong>✉ Email</strong></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://itsmyfacade.github.io/"><strong>Portfolio</strong></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/oneidy"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/itsmyfacade?tab=repositories"><strong>Repositories</strong></a>
-</p>
+<table width="100%">
+<tr>
+<td align="center" width="25%"><a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20opportunity"><strong>✉ CONTACT</strong></a></td>
+<td align="center" width="25%"><a href="https://itsmyfacade.github.io/"><strong>◈ PORTFOLIO</strong></a></td>
+<td align="center" width="25%"><a href="https://linkedin.com/in/oneidy"><strong>◉ LINKEDIN</strong></a></td>
+<td align="center" width="25%"><a href="https://github.com/itsmyfacade?tab=repositories"><strong>⌘ REPOSITORIES</strong></a></td>
+</tr>
+</table>
 
 <h2 align="center">Why review my engineering work?</h2>
 
@@ -65,47 +63,52 @@
 <h2 align="center">Flagship systems</h2>
 
 <!-- FLAGSHIPS_START -->
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/itsmyfacade/PROVENYXIS">PROVENYXIS</a></h3>
-<p><strong>Enterprise-style document intelligence and evidence retrieval</strong></p>
-<ul>
-<li>1,500 reconciled synthetic enterprise documents.</li>
-<li>PDF, Excel, PowerPoint, CSV, text and Markdown extraction, with optional local OCR.</li>
-<li>Source provenance, versions, SQLite state, authorization-aware retrieval and FastAPI.</li>
-<li>BM25, rank fusion, optional pretrained embeddings and Qdrant integrations.</li>
-</ul>
-<p><a href="https://github.com/itsmyfacade/PROVENYXIS">Repository</a> · <a href="#how-the-flagships-connect">System architecture</a></p>
-<sub>Currently private: public visitors need repository access. The full enterprise benchmark has not been claimed complete.</sub>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System">AEGIS</a></h3>
-<p><strong>Evidence-grounded investigation and reasoning</strong></p>
-<ul>
-<li>Python, FastAPI, typed LangGraph workflows and read-only SQL analysis.</li>
-<li>Structured synthesis, canonical evidence IDs and citation validation.</li>
-<li>20 separate interactive investigation scenarios.</li>
-<li>Synthetic retrieval evaluation: Recall@5 <strong>63.15% → 83.75%</strong>, MRR <strong>0.5104 → 0.8559</strong>.</li>
-</ul>
-<p><a href="https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System">Source and evaluation</a> · <a href="https://aegis-ai-y41k.onrender.com/demo/">Lightweight demo</a></p>
-<sub>Retrieval metrics do not establish answer accuracy. Citation-ID validation does not prove semantic entailment.</sub>
-</td>
-</tr>
-</table>
-<!-- FLAGSHIPS_END -->
 
-<h3 align="center" id="how-the-flagships-connect">How the flagships connect</h3>
+### 01 / [PROVENYXIS](https://github.com/itsmyfacade/PROVENYXIS)
 
-<p align="center">PROVENYXIS retrieves authorized, source-linked document evidence. AEGIS investigates, reasons over operational data and verifies references.</p>
+**Document intelligence, versioned provenance and authorized evidence retrieval**
 
 <div align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/flagship-system-poster.png">
-    <img src="assets/flagship-system.gif" width="100%" alt="Diagram: PROVENYXIS handles ingestion, versioning and retrieval. Its POST /v1/retrieve API supplies evidence to AEGIS for investigation, reasoning and citation verification.">
-  </picture>
-  <sub>Conceptual architecture reflecting the documented `POST /v1/retrieve` integration boundary.</sub>
+<img src="assets/provenyxis-architecture-v12.svg" width="100%" alt="PROVENYXIS: document ingestion, versioning and provenance, authorized lexical or semantic retrieval, and source-linked evidence delivery.">
 </div>
+
+PROVENYXIS processes heterogeneous documents while preserving source identity, versions and access boundaries. Its documented capabilities include PDF, Excel, PowerPoint, CSV, text and Markdown extraction; optional local OCR; SQLite-backed state; BM25; optional semantic embeddings, rank fusion and Qdrant integrations.
+
+**Documented baseline:** 1,500 reconciled synthetic documents. The 2,500-case corrected evaluation is a design artifact, not a claim of completed full benchmarking.
+
+**Explore:** [Repository](https://github.com/itsmyfacade/PROVENYXIS) · [Download Windows x64 portable preview v0.1.0-preview.11](https://github.com/itsmyfacade/PROVENYXIS/releases/download/v0.1.0-preview.11/PROVENYXIS-v0.1.0-preview.11-windows-x64-portable.zip) · [Release details](https://github.com/itsmyfacade/PROVENYXIS/releases/tag/v0.1.0-preview.11)
+
+<sub>The ZIP is a prerelease asset. Repository and download access may depend on GitHub permissions. No production certification is implied.</sub>
+
+### 02 / [AEGIS](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System)
+
+**Evidence-grounded AI investigation and structured reasoning**
+
+<div align="center">
+<img src="assets/aegis-architecture-v12.svg" width="100%" alt="AEGIS: typed requests, document evidence and read-only SQL, structured reasoning, citation checks, and evidence-linked reporting.">
+</div>
+
+AEGIS combines a bounded Python and LangGraph workflow, document retrieval, read-only operational SQL and evidence validation. Its response distinguishes findings, hypotheses, contradictions and missing support.
+
+**Synthetic retrieval evaluation:** 1,200 benchmark cases across 90 documents. Recall@5 improved from **63.15% to 83.75%**, and MRR from **0.5104 to 0.8559**. The workbench includes **20 separate interactive investigation scenarios**.
+
+**Explore:** [Source and tests](https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System) · [Lightweight demonstration](https://aegis-ai-y41k.onrender.com/demo/)
+
+<sub>Retrieval scores do not establish final-answer accuracy. Citation-ID validation does not guarantee semantic entailment.</sub>
+
+### How the two flagships connect
+
+<div align="center">
+<img src="assets/flagship-bridge-v12.svg" width="100%" alt="PROVENYXIS supplies authorized ranked evidence through POST /v1/retrieve to AEGIS investigation and reasoning.">
+</div>
+
+**Two independent systems, one documented integration contract.** PROVENYXIS supplies source-linked evidence; AEGIS consumes evidence for bounded investigation. The interface is POST /v1/retrieve. This does not imply a combined production deployment or modifications to the original AEGIS worktree.
+
+
+
+<!-- FLAGSHIPS_END -->
+
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-v10-dark.svg">
@@ -119,6 +122,13 @@
 | **[Intelligence Observatory](https://itsmyfacade.github.io/observatory/)** | Python ETL, SQLite validation, analysis-ready synthetic operational data, Power BI handoff. | [Case study](https://itsmyfacade.github.io/observatory/) |
 | **[Sentiment Lab](https://github.com/itsmyfacade/sentiment-app)** | DistilBERT inference with Flask API and Next.js UI; batch analysis and CSV export. | [Source](https://github.com/itsmyfacade/sentiment-app) · [Demo](https://sentiment-lab-web.onrender.com) |
 | **[Semantic Discovery](https://github.com/itsmyfacade/recommender-app)** | MiniLM embeddings, cosine ranking and a search interface for 80 synthetic catalog items. | [Source](https://github.com/itsmyfacade/recommender-app) · [Demo](https://semantic-discovery-web.onrender.com) |
+
+<h3 align="center">Semantic Discovery: the Recommender App</h3>
+
+<div align="center">
+<p><strong>Semantic retrieval beyond keyword matching.</strong> The <a href="https://github.com/itsmyfacade/recommender-app">Recommender App</a> uses the pretrained all-MiniLM-L6-v2 SentenceTransformer, cached embeddings and cosine similarity for top-k recommendations through a Flask API and Next.js frontend. Its catalog contains 80 synthetic demonstration items.</p>
+<a href="https://github.com/itsmyfacade/recommender-app">Inspect semantic recommendation code</a> · <a href="https://semantic-discovery-web.onrender.com">Explore the hosted demo</a>
+</div>
 
 <sub>Hosted free-tier demos can sleep or become temporarily unavailable. Repository source is the durable reference where public.</sub>
 
