@@ -1,0 +1,50 @@
+name: Render V9 signature profile
+on:
+  push:
+    branches:
+      - design/animated-profile-20261207
+    paths:
+      - scripts/render_profile_v9.py
+      - .github/workflows/render-profile-v9.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned renderer dependencies
+        run: python -m pip install --disable-pip-version-check Pillow==11.3.0 numpy==2.2.6
+      - name: Generate V9 media
+        run: python scripts/render_profile_v9.py
+      - name: Verify animations
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          for name in ('unlock-hero.gif','unlock-mobile.gif','flagship-system.gif'):
+              p=Path('assets')/name
+              im=Image.open(p)
+              assert im.n_frames == 40, (name, im.n_frames)
+              assert p.stat().st_size < 5_000_000, (name, p.stat().st_size)
+              print(name, im.size, im.n_frames, p.stat().st_size)
+          for name in ('unlock-hero-poster.png','unlock-mobile-poster.png','flagship-system-poster.png','toolbelt.png'):
+              assert (Path('assets')/name).is_file(), name
+          PY
+      - name: Commit generated images only to design branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/unlock-hero.gif assets/unlock-mobile.gif assets/flagship-system.gif
+          git add assets/unlock-hero-poster.png assets/unlock-mobile-poster.png
+          git add assets/flagship-system-poster.png assets/toolbelt.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Render V9 circular unlocking profile artwork"
+            git push origin HEAD:${{ github.ref_name }}
+          fi
