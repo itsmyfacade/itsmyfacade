@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="86" viewBox="0 0 1200 86" role="img" aria-label="Subtle animated engineering signal with emerald, teal, amber and rose glints">
+<defs>
+<linearGradient id="signal" x1="0" x2="1"><stop stop-color="#47A87B" stop-opacity="0"/><stop offset=".16" stop-color="#44A478" stop-opacity=".48"/><stop offset=".44" stop-color="#4DB4B1" stop-opacity=".86"/><stop offset=".71" stop-color="#80A8CE" stop-opacity=".68"/><stop offset=".88" stop-color="#D49EC6" stop-opacity=".40"/><stop offset="1" stop-color="#E4B562" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.carrier{stroke-dasharray:8 19;animation:carry 10s linear infinite}
+.carrier2{stroke-dasharray:2 22;animation:carry 14s linear infinite reverse}
+.light{animation:glint 5s ease-in-out infinite}
+@keyframes carry{to{stroke-dashoffset:-270}}
+@keyframes glint{0%,100%{opacity:.28}50%{opacity:.86}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<path d="M12 42H1188" stroke="#D5E1E3" stroke-width="1"/>
+<path d="M30 42C165 42 190 57 295 42S475 29 595 42S770 55 893 42S1074 33 1170 42" fill="none" stroke="url(#signal)" stroke-width="2.6" stroke-linecap="round" class="carrier"/>
+<path d="M30 42C165 42 190 57 295 42S475 29 595 42S770 55 893 42S1074 33 1170 42" fill="none" stroke="#66C4AC" stroke-width="1.3" opacity=".40" class="carrier2"/>
+<g class="light"><circle cx="295" cy="42" r="4.3" fill="#62BEA2"/><circle cx="295" cy="42" r="11" fill="none" stroke="#62BEA2" opacity=".24"/></g>
+<g class="light" style="animation-delay:-1.9s"><circle cx="595" cy="42" r="4.5" fill="#80A4D0"/><circle cx="595" cy="42" r="11" fill="none" stroke="#80A4D0" opacity=".22"/></g>
+<g class="light" style="animation-delay:-3.8s"><circle cx="893" cy="42" r="4.3" fill="#D89AC1"/><circle cx="893" cy="42" r="11" fill="none" stroke="#D89AC1" opacity=".22"/></g>
+<circle cx="1032" cy="41" r="3" fill="#E6B765" opacity=".65"/>
+</svg>
