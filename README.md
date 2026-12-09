@@ -52,7 +52,6 @@
       <img src="assets/proof-v10-light.svg" width="100%" alt="Verified project evidence: 1500 synthetic PROVENYXIS documents, 1200 synthetic AEGIS retrieval cases, optimized AEGIS Recall at five of 83.75 percent.">
     </picture>
   </a>
-  <sub>Project evidence is synthetic and project-reported. These are not customer counts or live production accuracy claims.</sub>
 </div>
 
 <picture>
