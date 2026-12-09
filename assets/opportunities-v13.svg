@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="card-title card-desc">
+<title id="card-title">Engineering opportunities</title>
+<desc id="card-desc">Applied AI, Python backend, integrations and quality automation. Remote preferred, Orlando-area opportunities considered.</desc>
+<defs>
+<linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FBFCFD"/><stop offset=".58" stop-color="#F5F8FA"/><stop offset="1" stop-color="#F4F7F9"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1"><stop stop-color="#28916B"/><stop offset=".56" stop-color="#3E9DAD"/><stop offset=".79" stop-color="#9B8AD5"/><stop offset="1" stop-color="#E5AA69"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#4CC4A4" stop-opacity=".18"/><stop offset=".6" stop-color="#73C5C9" stop-opacity=".065"/><stop offset="1" stop-color="#73C5C9" stop-opacity="0"/></radialGradient>
+<linearGradient id="underline" x2="1"><stop stop-color="#228A67"/><stop offset=".55" stop-color="#64C3B1"/><stop offset="1" stop-color="#DA9ECA"/></linearGradient>
+</defs>
+<style>
+.title{font-family:Inter,'Segoe UI',Arial,sans-serif;font-weight:750}
+.mono{font-family:'SFMono-Regular',Consolas,monospace}
+.body{font-family:Inter,'Segoe UI',Arial,sans-serif}
+.arc{transform-origin:1033px 129px;animation:drift 24s linear infinite}
+.arc2{transform-origin:1033px 129px;animation:drift 32s linear infinite reverse}
+.marker{animation:softpulse 4.5s ease-in-out infinite}
+.halo{animation:breathe 8s ease-in-out infinite}
+@keyframes drift{to{transform:rotate(360deg)}}
+@keyframes softpulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes breathe{0%,100%{opacity:.7}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.arc,.arc2,.marker,.halo{animation:none!important}}
+</style>
+<rect x="1.5" y="1.5" width="1197" height="257" rx="18" fill="url(#canvas)" stroke="#CBD8DD" stroke-width="2"/>
+<path d="M22 2H1178" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1033" cy="129" r="158" fill="url(#aura)" class="halo"/>
+<g opacity=".36"><path d="M874 41H1162M887 218H1167" stroke="#BBD5D4" stroke-width="1"/><path d="M870 61V204M1180 67V207" stroke="#BBD5D4" stroke-width="1"/></g>
+<g class="arc" fill="none"><circle cx="1033" cy="129" r="96" stroke="#278D74" stroke-opacity=".63" stroke-width="2.2" stroke-dasharray="67 29 22 34"/><circle cx="1033" cy="129" r="109" stroke="#4896B0" stroke-opacity=".25" stroke-dasharray="3 12"/></g>
+<g class="arc2" fill="none"><circle cx="1033" cy="129" r="73" stroke="#7B86C6" stroke-opacity=".54" stroke-width="2" stroke-dasharray="32 18 51 26"/><circle cx="1033" cy="129" r="53" stroke="#31A283" stroke-opacity=".27" stroke-dasharray="5 15"/></g>
+<circle cx="1033" cy="129" r="24" fill="#E9F5F0" stroke="#79BBA4" stroke-width="1.6"/>
+<circle cx="1033" cy="129" r="11" fill="#D6EFE4"/>
+<circle class="marker" cx="1033" cy="129" r="4.3" fill="#2D966C"/>
+<circle cx="1113" cy="66" r="5" fill="#EDBD68" opacity=".75"/>
+<circle cx="963" cy="185" r="4.2" fill="#DDA0C4" opacity=".8"/>
+<text x="40" y="43" class="mono" font-size="15" letter-spacing="1.7" font-weight="700" fill="#2B8D69">OPEN TO COLLABORATION</text>
+<text x="40" y="92" class="title" font-size="36" fill="#22323A">Engineering meaningful work.</text>
+<text x="42" y="123" class="body" font-size="18" fill="#5E6E76">Applied AI, software engineering and systems built to solve real problems.</text>
+<g font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="14.2" font-weight="700">
+<rect x="40" y="150" rx="10" width="156" height="34" fill="#E4F3EB" stroke="#A4D6BE"/><text x="55" y="172" fill="#207855">APPLIED AI</text>
+<rect x="207" y="150" rx="10" width="167" height="34" fill="#E7F1FA" stroke="#A9CDE5"/><text x="222" y="172" fill="#3277A0">PYTHON BACKEND</text>
+<rect x="385" y="150" rx="10" width="153" height="34" fill="#F2EDFB" stroke="#D2C3EB"/><text x="400" y="172" fill="#7865A3">API INTEGRATIONS</text>
+<rect x="549" y="150" rx="10" width="166" height="34" fill="#FFF5E5" stroke="#EFD7AA"/><text x="564" y="172" fill="#9A7431">QA AUTOMATION</text>
+</g>
+<rect x="40" y="208" rx="7" width="645" height="34" fill="#FFFFFF" stroke="#DAE4E6"/>
+<circle cx="57" cy="225" r="4.8" fill="#36A977" class="marker"/>
+<text x="72" y="230" class="body" font-size="15" fill="#536570">Remote preferred  ·  Orlando-area opportunities considered  ·  Available to interview</text>
+<path d="M40 194H718" stroke="url(#underline)" stroke-width="1.4" stroke-opacity=".42"/>
+</svg>
