@@ -19,9 +19,9 @@
 
 <table width="100%">
 <tr>
-<td width="25%" align="center"><a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20opportunity"><img src="assets/nav-contact-v12.svg" width="100%" alt="Email Oneidy"></a></td>
-<td width="25%" align="center"><a href="https://itsmyfacade.github.io/"><img src="assets/nav-portfolio-v12.svg" width="100%" alt="Explore engineering portfolio"></a></td>
-<td width="25%" align="center"><a href="https://linkedin.com/in/oneidy"><img src="assets/nav-linkedin-v12.svg" width="100%" alt="View LinkedIn"></a></td>
+<td width="25%" align="center"><a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20opportunity"><img src="assets/nav-contact-v15.svg" width="100%" alt="Email Oneidy"></a></td>
+<td width="25%" align="center"><a href="https://itsmyfacade.github.io/"><img src="assets/nav-portfolio-v15.svg" width="100%" alt="Explore engineering portfolio"></a></td>
+<td width="25%" align="center"><a href="https://linkedin.com/in/oneidy"><img src="assets/nav-linkedin-v15.svg" width="100%" alt="View LinkedIn"></a></td>
 <td width="25%" align="center"><a href="https://github.com/itsmyfacade?tab=repositories"><img src="assets/nav-repositories-v12.svg" width="100%" alt="Explore GitHub repositories"></a></td>
 </tr>
 </table>
@@ -59,8 +59,8 @@
 <div align="center">
   <a href="https://github.com/itsmyfacade/RAG-AI-Evidence-Grounded-Intelligence-System/blob/main/docs/PHASE3_RELEASE_EVIDENCE.md">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/proof-aegis-dark-v14.svg">
-      <img src="assets/proof-aegis-light-v14.svg" width="100%" alt="AEGIS evaluation: 1200 synthetic retrieval cases, 90 documents, 20 investigation scenarios and 40 pending independent review cases. Baseline versus optimized Recall at 5, MRR, nDCG at 5, evidence coverage, abstention and latency.">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/proof-aegis-dark-v15.svg">
+      <img src="assets/proof-aegis-light-v15.svg" width="100%" alt="AEGIS evaluation: 1200 synthetic retrieval cases, 90 documents, 20 investigation scenarios and 40 pending independent review cases. Baseline versus optimized Recall at 5, MRR, nDCG at 5, evidence coverage, abstention and latency.">
     </picture>
   </a>
 </div>
