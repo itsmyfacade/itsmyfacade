@@ -191,15 +191,18 @@ Pytest · Playwright · Ruff · Pyright · CI/CD · Browser debugging · API tes
 
 <h2 align="center">Open to engineering opportunities</h2>
 
+<div align="center">
+  <img src="assets/opportunities-v13.svg" width="100%" alt="Engineering meaningful work. Applied AI, Python backend, API integrations and QA automation. Remote preferred, Orlando-area opportunities considered, available to interview.">
+</div>
+
 <p align="center">
-Applied AI Engineer · Python Software Engineer · Backend Developer · AI Integration Engineer · QA Automation<br>
-<strong>Remote preferred</strong> · Orlando-area opportunities considered · Available to interview
+  <a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20opportunity"><strong>Start a conversation</strong></a>
+  &nbsp;&nbsp; · &nbsp;&nbsp;
+  <a href="https://itsmyfacade.github.io/"><strong>Explore engineering work</strong></a>
+  &nbsp;&nbsp; · &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/oneidy"><strong>Connect on LinkedIn</strong></a>
 </p>
 
 <div align="center">
-  <a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20opportunity"><strong>Let's talk</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://itsmyfacade.github.io/"><strong>Engineering portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/oneidy"><strong>LinkedIn</strong></a>
+  <img src="assets/opportunities-signal-v13.svg" width="100%" alt="Animated flowing engineering signal with emerald, teal, subtle amber and rose highlights.">
 </div>
