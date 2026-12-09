@@ -19,10 +19,10 @@
 
 <table width="100%">
 <tr>
-<td align="center" width="25%"><a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20opportunity"><strong>✉ CONTACT</strong></a></td>
-<td align="center" width="25%"><a href="https://itsmyfacade.github.io/"><strong>◈ PORTFOLIO</strong></a></td>
-<td align="center" width="25%"><a href="https://linkedin.com/in/oneidy"><strong>◉ LINKEDIN</strong></a></td>
-<td align="center" width="25%"><a href="https://github.com/itsmyfacade?tab=repositories"><strong>⌘ REPOSITORIES</strong></a></td>
+<td width="25%" align="center"><a href="mailto:oneidyconstanzagarcia@gmail.com?subject=Engineering%20opportunity"><img src="assets/nav-contact-v12.svg" width="100%" alt="Email Oneidy"></a></td>
+<td width="25%" align="center"><a href="https://itsmyfacade.github.io/"><img src="assets/nav-portfolio-v12.svg" width="100%" alt="Explore engineering portfolio"></a></td>
+<td width="25%" align="center"><a href="https://linkedin.com/in/oneidy"><img src="assets/nav-linkedin-v12.svg" width="100%" alt="View LinkedIn"></a></td>
+<td width="25%" align="center"><a href="https://github.com/itsmyfacade?tab=repositories"><img src="assets/nav-repositories-v12.svg" width="100%" alt="Explore GitHub repositories"></a></td>
 </tr>
 </table>
 
