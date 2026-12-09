@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Oneidy Constanza Garcia. Animated vector hero with a subtle sliding glare, rotating unlock rings and precision engineering signal paths.">
 <style>
-}
 .dot{animation:p 1.6s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
 .scan{animation:s 6.8s linear infinite} @keyframes s{0%{transform:translateX(-290px)}100%{transform:translateX(1200px)}}
 .fade{animation:f 1.2s ease-out both} @keyframes f{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}
