@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-label="Document intelligence PROVENYXIS connects through POST /v1/retrieve to AEGIS investigation without conflating the two products"><defs>
+<linearGradient id="paper" x2="1" y2="1"><stop stop-color="#F8FAFC"/><stop offset="1" stop-color="#EFF3F7"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#1E926B"/><stop offset=".65" stop-color="#2DB8A2"/><stop offset="1" stop-color="#577CD0"/></linearGradient>
+<filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+</defs><style>.label{font-family:Inter,Arial,sans-serif;font-weight:700}.mono{font-family:Consolas,monospace}.note{font-family:Inter,Arial,sans-serif}.packet{animation:packet 6s linear infinite}.packet2{animation:packet 7s linear infinite;animation-delay:-2s}.pulse{animation:pulse 4s ease-in-out infinite}@keyframes packet{to{stroke-dashoffset:-140}}@keyframes pulse{50%{opacity:.4}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="1198" height="174" rx="18" fill="url(#paper)" stroke="#C9D4DB" stroke-width="2"/>
+<text x="30" y="38" class="mono" font-size="14" letter-spacing="1" fill="#5B7181">INTEROPERABILITY / EXPLICIT CONTRACT</text>
+<rect x="30" y="57" width="348" height="78" rx="12" fill="#E8F5EF" stroke="#7CBFA0" stroke-width="1.8"/>
+<text x="50" y="88" class="label" font-size="20" fill="#24664D">PROVENYXIS</text><text x="50" y="113" class="note" font-size="13" fill="#47685A">Authorized ranked evidence</text>
+<rect x="822" y="57" width="348" height="78" rx="12" fill="#EAF0FB" stroke="#8BA8D7" stroke-width="1.8"/>
+<text x="843" y="88" class="label" font-size="20" fill="#4569A1">AEGIS</text><text x="843" y="113" class="note" font-size="13" fill="#5A7298">Investigation and reasoning</text>
+<path d="M378 96H822" stroke="#C0D0D6" stroke-width="5"/><path class="packet" d="M378 96H822" stroke="#2C9876" stroke-width="2.7" stroke-dasharray="8 16"/>
+<text x="600" y="79" text-anchor="middle" fill="#346A76" class="mono" font-size="15">POST /v1/retrieve</text>
+<text x="600" y="154" text-anchor="middle" fill="#6E7E87" class="mono" font-size="12">DOCUMENTED INTEGRATION BOUNDARY · NOT A SINGLE MONOLITH</text>
+</svg>
